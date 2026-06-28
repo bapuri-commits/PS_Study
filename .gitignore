@@ -1,0 +1,12 @@
+# Obsidian - 캐시/작업상태만 제외, 설정은 추적
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.trash/
