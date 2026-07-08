@@ -1,4 +1,8 @@
 [
   "templater-obsidian",
-  "obsidian-git"
+  "obsidian-git",
+  "obsidian-linter",
+  "dataview",
+  "code-styler",
+  "obsidian-excalidraw-plugin"
 ]
